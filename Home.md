@@ -11,5 +11,5 @@ The purpose of this project is to produce an analysis using the GHE (2000-2019) 
 The algorithms in this repository are written to run in the Stata statistical statistical software (current version used is v17).
 
 ## Report Layout
-See the proposed report layout [in the next section](https://github.com/ianhambleton/repo_w003/wiki/layout)
+See the proposed report layout [in the next section](https://github.com/ianhambleton/repo_w003/wiki/Layout)
 
