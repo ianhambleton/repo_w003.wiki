@@ -99,7 +99,16 @@ Next, we produce life expectancy graphics and accompanying metrics.
 
 <details><summary> 
 
-**_(chap1-life-expectancy-001)_<br>Choropleth maps of LE0 in 2000 and in 2019**</summary><blockquote>
+**_(chap1-life-010-stats)_<br>Basic Life Expectancy at birth summary by regions for 2000, 2005, 2010, 2015, 2019**</summary><blockquote>
+
+input dataset: 
+- who-lifetable-2019-all.dta
+
+</blockquote></details>  
+
+<details><summary> 
+
+**_(chap1-life-020-choropleth)_<br>Choropleth maps of LE0 in 2000 and in 2019**</summary><blockquote>
 
 input datasets: 
 - americas-ex0-full.dta
@@ -110,7 +119,7 @@ input datasets:
 
 <details><summary> 
 
-**_(chap1-life-expectancy-002-all.do)_<br>Panel Graphic of life expectancy (LE) and Healthy Life Expectancy (HALE) over time for EIGHT subregions of the Americas**</summary><blockquote>
+**_(chap1-life-030-panel.do)_<br>Panel Graphic of life expectancy (LE) and Healthy Life Expectancy (HALE) over time for EIGHT subregions of the Americas**</summary><blockquote>
 
 input dataset: 
 - who-lifetable-2019-all.dta
@@ -121,7 +130,7 @@ This graphic is not used. It combines graphs for LE/HALE at birth (top panel set
 
 <details><summary> 
 
-**_(chap1-life-expectancy-002-birth.do)_<br>Panel Graphic of life expectancy (LE) and Healthy Life Expectancy (HALE) AT BIRTH over time for EIGHT subregions of the Americas**</summary><blockquote>
+**_(chap1-life-040-panel-birth.do)_<br>Panel Graphic of life expectancy (LE) and Healthy Life Expectancy (HALE) AT BIRTH over time for EIGHT subregions of the Americas**</summary><blockquote>
 
 input dataset: 
 - who-lifetable-2019-all.dta
@@ -131,7 +140,7 @@ input dataset:
 
 <details><summary> 
 
-**_(chap1-life-expectancy-002-elderly.do)_<br>Panel Graphic of life expectancy (LE) and Healthy Life Expectancy (HALE) AT 60 YEARS over time for EIGHT subregions of the Americas**</summary><blockquote>
+**_(chap1-life-050-panel-elderly.do)_<br>Panel Graphic of life expectancy (LE) and Healthy Life Expectancy (HALE) AT 60 YEARS over time for EIGHT subregions of the Americas**</summary><blockquote>
 
 input dataset: 
 - who-lifetable-2019-all.dta
@@ -141,7 +150,7 @@ input dataset:
 
 <details><summary> 
 
-**_(chap1-life-expectancy-003.do)_<br>Creates most of the metrics we quote in the text associated with the LIFE EXPECTANCY SECTION**</summary><blockquote>
+**_(chap1-life-060-stats2.do)_<br>Creates most of the metrics we quote in the text associated with the LIFE EXPECTANCY SECTION**</summary><blockquote>
 
 input dataset: 
 - who-lifetable-2019-all.dta
@@ -152,7 +161,7 @@ input dataset:
 
 <details><summary> 
 
-**_(chap1-life-expectancy-004-subregions.do)_<br>Panel Equiplot showing range of LE/HALE at birth within each subregion of the Americas**</summary><blockquote>
+**_(chap1-life-070-equiplot.do)_<br>Panel Equiplot showing range of LE/HALE at birth within each subregion of the Americas**</summary><blockquote>
 
 This generates an associated discussion of LE/HALE range between countries of the Americas
 
@@ -164,7 +173,7 @@ input dataset:
 
 <details><summary> 
 
-**_(chap1-life-expectancy-005-ecological.do)_<br>Panel regression plot - showing association of Health expenditure and health staffing with Life expectancy at birth**</summary><blockquote>
+**_(chap1-life-080-regression.do)_<br>Panel regression plot - showing association of Health expenditure and health staffing with Life expectancy at birth**</summary><blockquote>
 
 Brief and not-comprehensive regression work to highlight the role of economics in life expectancy.
 
