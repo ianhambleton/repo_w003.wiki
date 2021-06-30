@@ -8,4 +8,8 @@ WHO’s Global Health Estimates (GHE) present comprehensive and comparable time-
 The purpose of this project is to produce an analysis using the GHE (2000-2019) trend-series presenting results on health-related indicators disaggregated by age, sex, and cause. The analysis will consider the different subregions and focus on changes over time. The idea is to produce one technical report, and two peer-reviewed articles from this work. 
 
 ## Algorithms
-The algorithms in this repository are all written to run in the Stata statistical statistical software (cuurent version used is v16).
+The algorithms in this repository are written to run in the Stata statistical statistical software (current version used is v17).
+
+## Report Layout
+See the proposed report layout [in the next section](https://github.com/ianhambleton/repo_w003/wiki/layout)
+
