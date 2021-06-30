@@ -26,7 +26,6 @@ We received the GHE death data as a single (rather large) Stata file. The follow
 
 </blockquote></details>
   
----
 
 
 <details><summary> 
@@ -96,7 +95,6 @@ List as follows:
 
 </blockquote></details>  
 
----
 
 <details><summary> 
 
@@ -108,7 +106,6 @@ We use this for Chapter 2 individual causes of death
 
 </blockquote></details>  
 
----
 
 <details><summary> 
 
@@ -128,4 +125,3 @@ Save data subset(s):
 
 </blockquote></details>  
 
----
