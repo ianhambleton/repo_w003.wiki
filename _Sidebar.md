@@ -1,5 +1,5 @@
 - [Project Description](https://github.com/ianhambleton/repo_w003/wiki/Home)
-- [Project Layout](https://github.com/ianhambleton/repo_w003/wiki/Layout)
+- [Project Layout](https://github.com/ianhambleton/repo_w003/wiki/Report-Layout)
     - [Chapter 1. Data Prep](https://github.com/ianhambleton/repo_w003/wiki/ch1-prep)  
     - [Chapter 1. Analytics](https://github.com/ianhambleton/repo_w003/wiki/ch1-analytics)
     - [Chapter 2. Data Preparation](https://github.com/ianhambleton/repo_w003/wiki/ch2-prep)
