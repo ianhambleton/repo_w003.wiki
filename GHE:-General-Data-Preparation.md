@@ -1,6 +1,6 @@
 We received the GHE death data as a single (rather large) Stata file. The following algorithms performed some initial data preparation, which was mostly to extract necessary information, and create a series of more manageable file sizes:
 
-___
+---
 <details><summary> 
 
 **Load the GHE disease burden file _(ap10-load-ghe-burden.do)_**</summary><blockquote>
@@ -24,8 +24,9 @@ ___
 3. DALY: who-ghe-daly-001.dta
 4. DEATHS: who-ghe-deaths-001.dta
 
-</blockquote></details>  
-___
+</blockquote></details>
+  
+---
 
 
 <details><summary> 
@@ -94,7 +95,8 @@ List as follows:
 - who-ghe-`var'-001-who6 (Western Pacific)
 
 </blockquote></details>  
-___
+
+---
 
 <details><summary> 
 
@@ -105,7 +107,8 @@ We use this for Chapter 2 individual causes of death
 
 
 </blockquote></details>  
-___
+
+---
 
 <details><summary> 
 
@@ -124,4 +127,5 @@ Save data subset(s):
 - who-ghe-deaths-americas
 
 </blockquote></details>  
-___
+
+---
