@@ -1,6 +1,7 @@
 We produced a number of possible graphic layouts for the initial report outline. These Stata DO files produce the graphics templates presented in that 
 
 ___
+
 <details><summary> 
 
 **Equiplot example _(ap100-equiplot-example.do)_**</summary><blockquote>
@@ -15,6 +16,7 @@ Uses Americas dataset (who-ghe-deaths-001-who2)
 </blockquote></details>
 
 </blockquote></details>  
+
 ___
 
 <details><summary> 
@@ -22,7 +24,8 @@ ___
 **Heatmap example _(ap110-heatmap-example.do)_**</summary><blockquote>
 Used heatmap from a previous analysis (p122)
 
-</blockquote></details>  
+</blockquote></details> 
+ 
 ___
 
 <details><summary> 
@@ -31,6 +34,7 @@ ___
 Uses Americas dataset (who-ghe-deaths-002-who2)
 
 </blockquote></details>  
+
 ___
 
 <details><summary> 
@@ -39,6 +43,7 @@ ___
 Uses Americas dataset (who-ghe-deaths-002-who2)
 
 </blockquote></details>  
+
 ___
 
 <details><summary> 
@@ -47,6 +52,7 @@ ___
 Uses Caribbean dataset of elderly metrics (Figures.xlsx)
 
 </blockquote></details>  
+
 ___
 
 <details><summary> 
@@ -55,7 +61,9 @@ ___
 Uses Americas dataset (who-ghe-deaths-001-who2)
 
 </blockquote></details>  
+
 ___
+
 
 <details><summary> 
 
@@ -63,6 +71,7 @@ ___
 Uses Life Expectancy dataset (who-lifetable-2019-all)
 
 </blockquote></details>  
+
 ___
 
 <details><summary> 
