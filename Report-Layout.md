@@ -16,3 +16,22 @@ The report will be in three chapters:
 |two|2.5|Diabetes|leading causes of deaths. Change over time. Deaths across the life course. Regional inequalities|
 |two|2.6|Mental Health and Neurological Conditions|leading causes of deaths. Change over time. Deaths across the life course. Regional inequalities|
 |two|2.7|External Causes|leading causes of deaths. Change over time. Deaths across the life course. Regional inequalities|
+
+#### CHAPTER 3
+|Chapter|Section|Header|Description|  
+|--------------------------------------|----|-------------------|----------------------------------------------------------------------------|
+|three|3.1|Major trends|A plain language summary of some major themes identified in Chapters 1 and 2|
+|three|3.2|Regional interventions|A brief review of some major preventive and treatment initiatives across the region. Possible case studies?|
+|three|3.3|The effect of COVID-19|Brief review of the likely effect of COVID-19 on regional life expectancy and mortality|
+|three|3.4|Way forward. A pathway to regional resilience|
+
+#### ONLINE SUPPLEMENT
+|Chapter|Section|Header|Description|  
+|--------------------------------------|----|-------------------|----------------------------------------------------------------------------|
+|online|S1|1-page factsheets for each of the causes of death discussed in the report. This will include:|
+| | |5 main causes of CVD deaths|
+| | |23 main causes of cancer deaths|
+| | |2 main causes of chronic respiratory deaths|
+| | |diabetes|
+| | |16 main causes of death from mental health / neurological conditions|
+| | |13 main causes of death from external causes|
