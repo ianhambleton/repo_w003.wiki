@@ -4,7 +4,7 @@ ___
 
 <details><summary> 
 
-**Equiplot example _(ap100-equiplot-example.do)_**</summary><blockquote>
+**_(ap100-equiplot-example.do)_<br>Equiplot example**</summary><blockquote>
 Uses Americas dataset (who-ghe-deaths-001-who2)
 
 <details><summary> 
@@ -20,7 +20,7 @@ Uses Americas dataset (who-ghe-deaths-001-who2)
 
 <details><summary> 
 
-**Heatmap example _(ap110-heatmap-example.do)_**</summary><blockquote>
+**_(ap110-heatmap-example.do)_<br>Heatmap example**</summary><blockquote>
 Used heatmap from a previous analysis (p122)
 
 </blockquote></details> 
@@ -28,7 +28,7 @@ Used heatmap from a previous analysis (p122)
 
 <details><summary> 
 
-**Linechart example _(ap120-linechart-example.do)_**</summary><blockquote>
+**_(ap120-linechart-example.do)_<br>Linechart example**</summary><blockquote>
 Uses Americas dataset (who-ghe-deaths-002-who2)
 
 </blockquote></details>  
@@ -36,7 +36,7 @@ Uses Americas dataset (who-ghe-deaths-002-who2)
 
 <details><summary> 
 
-**Slopechart example _(ap130-slopechart-example.do)_**</summary><blockquote>
+**_(ap130-slopechart-example.do)_<br>Slopechart example**</summary><blockquote>
 Uses Americas dataset (who-ghe-deaths-002-who2)
 
 </blockquote></details>  
@@ -44,7 +44,7 @@ Uses Americas dataset (who-ghe-deaths-002-who2)
 
 <details><summary> 
 
-**Sparklines example _(ap140-sparklines-example.do)_**</summary><blockquote>
+**_(ap140-sparklines-example.do)_<br>Sparklines example**</summary><blockquote>
 Uses Caribbean dataset of elderly metrics (Figures.xlsx)
 
 </blockquote></details>  
@@ -52,7 +52,7 @@ Uses Caribbean dataset of elderly metrics (Figures.xlsx)
 
 <details><summary> 
 
-**Stacked area chart example _(ap150-stacked-example.do)_**</summary><blockquote>
+**_(ap150-stacked-example.do)_<br>Stacked area chart example**</summary><blockquote>
 Uses Americas dataset (who-ghe-deaths-001-who2)
 
 </blockquote></details>  
@@ -60,7 +60,7 @@ Uses Americas dataset (who-ghe-deaths-001-who2)
 
 <details><summary> 
 
-**Panel of line charts _(ap160-linepanel-example.do )_**</summary><blockquote>
+**_(ap160-linepanel-example.do )_<br>Panel of line charts**</summary><blockquote>
 Uses Life Expectancy dataset (who-lifetable-2019-all)
 
 </blockquote></details>  
@@ -68,7 +68,7 @@ Uses Life Expectancy dataset (who-lifetable-2019-all)
 
 <details><summary> 
 
-**Choropleth map example _(ap170-map-example.do)_**</summary><blockquote>
+**_(ap170-map-example.do)_<br>Choropleth map example**</summary><blockquote>
 Uses Americas dataset (americas-ex0-full)
 
 <details><summary> 
