@@ -1,5 +1,4 @@
 The first section of Chapter 1 presents information on Life Expectancy in the Americas. We downloaded the Life Expectancy data from the World health Organisation Global Health Observatory.
-
 ___
 <details><summary> 
 
@@ -12,7 +11,6 @@ Downloaded on: 15-Apr-2021
 
 </blockquote></details>  
 ___
-
 <details><summary> 
 
 **Load and prepare WHO regions lifetable datasets _(p004-life-whoregions.do)_**</summary><blockquote>
@@ -23,7 +21,6 @@ Downloaded on: 15-Apr-2021
 
 </blockquote></details>  
 ___
-
 <details><summary> 
 
 **Load and prepare WB income groups lifetable datasets _(p004-life-wbregions.do)_**</summary><blockquote>
@@ -35,7 +32,6 @@ Downloaded on: 15-Apr-2021
 
 </blockquote></details>  
 ___
-
 <details><summary> 
 
 **Load and prepare country-level lifetable datasets for the Americas only _(p004-life-country.do)_**</summary><blockquote>
@@ -80,7 +76,6 @@ input dataset:
 
 </blockquote></details>  
 ___
-
 <details><summary> 
 
 **Join the global, regional, and country-level life expectancy datasets _(p004-life-join.do)_**</summary><blockquote>
@@ -93,3 +88,7 @@ input datasets:
 
 The final LE dataset becomes
 - americas-ex0.dta
+
+</blockquote></details> 
+___
+XXX
