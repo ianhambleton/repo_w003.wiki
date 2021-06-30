@@ -17,7 +17,6 @@ Uses Americas dataset (who-ghe-deaths-001-who2)
 
 </blockquote></details>  
 
-___
 
 <details><summary> 
 
@@ -26,7 +25,6 @@ Used heatmap from a previous analysis (p122)
 
 </blockquote></details> 
  
-___
 
 <details><summary> 
 
@@ -35,7 +33,6 @@ Uses Americas dataset (who-ghe-deaths-002-who2)
 
 </blockquote></details>  
 
-___
 
 <details><summary> 
 
@@ -44,7 +41,6 @@ Uses Americas dataset (who-ghe-deaths-002-who2)
 
 </blockquote></details>  
 
-___
 
 <details><summary> 
 
@@ -53,7 +49,6 @@ Uses Caribbean dataset of elderly metrics (Figures.xlsx)
 
 </blockquote></details>  
 
-___
 
 <details><summary> 
 
@@ -61,8 +56,6 @@ ___
 Uses Americas dataset (who-ghe-deaths-001-who2)
 
 </blockquote></details>  
-
-___
 
 
 <details><summary> 
@@ -72,7 +65,6 @@ Uses Life Expectancy dataset (who-lifetable-2019-all)
 
 </blockquote></details>  
 
-___
 
 <details><summary> 
 
