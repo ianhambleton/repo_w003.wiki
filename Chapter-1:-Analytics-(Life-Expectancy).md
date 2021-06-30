@@ -112,7 +112,7 @@ The final LE dataset becomes
 
 <details><summary> 
 
-**_(ap260-life-hale-country.do)_<br>Prepare regional HALE dataset in preparation for graphing**</summary><blockquote>
+**_(ap260-life-hale-region.do)_<br>Prepare regional HALE dataset in preparation for graphing**</summary><blockquote>
 
 input datasets: 
 - hale-2019-region.csv
