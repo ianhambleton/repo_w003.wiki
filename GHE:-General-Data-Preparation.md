@@ -3,7 +3,7 @@ We received the GHE death data as a single (rather large) Stata file. The follow
 ---
 <details><summary> 
 
-**Load the GHE disease burden file _(ap10-load-ghe-burden.do)_**</summary><blockquote>
+**_(ap10-load-ghe-burden.do)_<br>Load the GHE disease burden file**</summary><blockquote>
 
 **Input dataset: dths_yld_daly.dta**
 - Received as a large Stata dataset, from Bochen Cao (WHO). 
@@ -30,7 +30,7 @@ We received the GHE death data as a single (rather large) Stata file. The follow
 
 <details><summary> 
 
-**Further GHE disease burden file restrictions. Part I _(ap20-ghe-burden-byregion.do)_**</summary><blockquote>
+**_(ap20-ghe-burden-byregion.do)_<br>Further GHE disease burden file restrictions. Part I**</summary><blockquote>
 
 Further dataset reductions to reduce filesize. 
 Input datasets: 
@@ -98,7 +98,7 @@ List as follows:
 
 <details><summary> 
 
-**Further GHE disease burden file restrictions. Part II _(ap30-ghe-burden-byregion-allcauses.do)_**</summary><blockquote>
+**_(ap30-ghe-burden-byregion-allcauses.do)_<br>Further GHE disease burden file restrictions. Part II**</summary><blockquote>
 
 Same as previous DO file except _**without**_ CAUSE restriction
 We use this for Chapter 2 individual causes of death
@@ -109,7 +109,7 @@ We use this for Chapter 2 individual causes of death
 
 <details><summary> 
 
-**Americas dataset without restricting cause of death _(ap40-ghe-burden-leading.do)_** </summary><blockquote>
+**_(ap40-ghe-burden-leading.do)_<br>Americas dataset without restricting cause of death** </summary><blockquote>
 
 input dataset: 
 - who-ghe-yll-001 
