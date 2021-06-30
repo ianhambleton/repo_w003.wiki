@@ -6,6 +6,14 @@ ___
 **Equiplot example _(ap100-equiplot-example.do)_**</summary><blockquote>
 Uses Americas dataset (who-ghe-deaths-001-who2)
 
+<details><summary> 
+
+*Click arrow to view Equiplot* </summary><blockquote>
+
+![Equiplot Example](https://github.com/ianhambleton/repo_w003/blob/master/example_graphics/equiplot1.jpg)
+  
+</blockquote></details>
+
 </blockquote></details>  
 ___
 
