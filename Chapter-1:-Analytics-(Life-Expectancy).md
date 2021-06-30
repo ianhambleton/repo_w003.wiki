@@ -93,6 +93,35 @@ The final LE dataset becomes
 
 </blockquote></details> 
 
+
+<details><summary> 
+
+**_(ap250-life-hale-country.do)_<br>Prepare country-level HALE dataset in preparation for graphing**</summary><blockquote>
+
+input datasets: 
+- hale-2019-country.csv
+
+The final LE dataset becomes
+- who-hale-2019-country.dta
+
+</blockquote></details> 
+
+
+
+
+
+<details><summary> 
+
+**_(ap260-life-hale-country.do)_<br>Prepare regional HALE dataset in preparation for graphing**</summary><blockquote>
+
+input datasets: 
+- hale-2019-region.csv
+
+The final LE dataset becomes
+- who-hale-2019-regions.dta
+
+</blockquote></details> 
+
 ---
 
 Next, we produce life expectancy graphics and accompanying metrics.
