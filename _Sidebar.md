@@ -2,7 +2,7 @@
 - [Project Layout](https://github.com/ianhambleton/repo_w003/wiki/Report-Layout)
     - [GHE. General Data Preparation](https://github.com/ianhambleton/repo_w003/wiki/GHE:-General-Data-Preparation)  
     - [GHE. Example Graphics for Report Outline](https://github.com/ianhambleton/repo_w003/wiki/GHE:-Example-Graphics)  
-    - [Chapter 1. Analytics](https://github.com/ianhambleton/repo_w003/wiki/ch1-analytics)
+    - [Chapter 1. Analytics](https://github.com/ianhambleton/repo_w003/wiki/Chapter-1:-Analytics)
     - [Chapter 2. Data Preparation](https://github.com/ianhambleton/repo_w003/wiki/ch2-prep)
     - [Chapter 2. Analytics - CVD](https://github.com/ianhambleton/repo_w003/wiki/ch2-cvd)
     - [Chapter 2. Analytics - Cancers](https://github.com/ianhambleton/repo_w003/wiki/ch2-cancer)
