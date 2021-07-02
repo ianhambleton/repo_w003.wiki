@@ -1,6 +1,8 @@
 The following DO files create the analytics for the second part of Chapter 1 - dealing with deaths - number of deaths and age-standardized mortality rates for WHO-regions and for PAHO subregions. 
 
 ---
+#### Preparing age-standardized mortality rate data 
+
 <details><summary> 
 
 **_(chap2-100-cvd-rate-subregion.do)_<br>Calculation of age-standardized mortality rates for PAHO-subregions**</summary><blockquote>
@@ -77,6 +79,8 @@ Saved datasets
 </blockquote></details>
 
 ---
+
+#### Preparing age-standardized DALY rate data 
 
 <details><summary> 
 
@@ -159,6 +163,8 @@ Saved datasets
 
 ---
 
+#### Preparing DEATH, DALY, YLL totals
+
 <details><summary> 
 
 **_(chap2-150-cvd-daly.do)_<br>Calculation of DALY totals.**</summary><blockquote>
@@ -192,7 +198,7 @@ Saved datasets
 
 <details><summary> 
 
-**_(chap2-150-cvd-yll.do)_<br>Calculation of YLL totals.**</summary><blockquote>
+**_(chap2-170-cvd-yll.do)_<br>Calculation of YLL totals.**</summary><blockquote>
 
 Algorithm to calculate YLL totals by WHO region, PAHO subregion, and for countries of the Americas.
 
@@ -205,6 +211,8 @@ Saved datasets
 </blockquote></details>
 
 ---
+
+#### Analysis algorithms 
 
 The following algorithms produce metrics and other analytics for Chapter 2, CVD.
 
