@@ -77,6 +77,104 @@ Saved datasets
 </blockquote></details>
 
 
+<details><summary> 
+
+**_(chap2-110-cvd-daly-subregion.do)_<br>Calculation of age-standardized DALY rates for PAHO-subregions**</summary><blockquote>
+
+Algorithm to produce age-standardized DALY rates for each PAHO subregion.
+Age-standardized to the WHO (2000) standard population (up to 75+ years)
+ 
+input dataset: 
+- who-ghe-deaths-001-who2-allcauses (WHO2 = The Americas)
+
+Saved datasets
+- chap2_cvd_daly_001.dta (Women [sex=2] and Men [sex=1] separately)
+- chap2_cvd_001_daly_both.dta (Women and men combined, sex==3)
+
+</blockquote></details>
+
+<details><summary> 
+
+**_(chap2-102-cvd-daly-region.do)_<br>Calculation of age-standardized DALY rates for WHO-regions**</summary><blockquote>
+
+Algorithm to produce age-standardized DALY rates for each WHO region.
+Age-standardized to the WHO (2000) standard population (up to 75+ years)
+ 
+input dataset: 
+- who-ghe-deaths-001-<who1>/<who6>-allcauses (WHO<1-6> = The 6 WHO regions)
+
+Saved datasets
+- chap2_cvd_daly_002.dta (Women [sex=2] and Men [sex=1] separately)
+- chap2_cvd_daly_002_both.dta (Women and men combined, sex==3)
+
+</blockquote></details>
+
+
+<details><summary> 
+
+**_(chap2-104-cvd-daly-country.do)_<br>Calculation of age-standardized DALY rates for countries of the Americas**</summary><blockquote>
+
+Algorithm to produce age-standardized DALY rates for each of 33 countries in the Americas.
+Age-standardized to the WHO (2000) standard population (up to 75+ years)
+ 
+input dataset: 
+- who-ghe-deaths-001-who2-allcauses (WHO2 = The Americas)
+
+Saved datasets
+- chap2_cvd_daly_003.dta (Women [sex=2] and Men [sex=1] separately)
+- chap2_cvd_003_daly_both.dta (Women and men combined, sex==3)
+
+</blockquote></details>
+
+
+<details><summary> 
+
+**_(chap2-106-cvd-daly-join.do)_<br>Joining the DALY rate datasets into a single DALY rate dataset**</summary><blockquote>
+
+Algorithm to join age-standardized DALY rates for WHO regions, PAHO subregions, and countries of the Americas. 
+Age-standardized to the WHO (2000) standard population (to 75+ years)
+Also merge in the DEATHS COUNT dataset
+Also merge in the DALY count dataset
+ 
+input datasets: 
+- MORTALITY RATE DATA
+- chap2_cvd_daly_001.dta (PAHO subgroups. women and men separately)
+- chap2_cvd_daly_001_both.dta (PAHO subgroups. women and men combined)
+- chap2_cvd_daly_002.dta (WHO groups. women and men separately)
+- chap2_cvd_daly_002_both.dta (WHO groups. women and men combined)
+- chap2_cvd_daly_003.dta (Countries. women and men separately)
+- chap2_cvd_daly_003_both.dta (Countries. women and men combined)
+- DEATHS DATA
+- chap2_cvd_dths.dta
+- chap2_cvd_dths_both.dta
+- DALY DATA
+- chap2_cvd_daly.dta
+- chap2_cvd_daly_both.dta
+
+Saved datasets
+- chap2_cvd_mr.dta
+
+</blockquote></details>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 <details><summary> 
 
