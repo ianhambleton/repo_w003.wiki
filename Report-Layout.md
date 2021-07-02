@@ -37,4 +37,4 @@ The report will be in three chapters:
 | | |13 main causes of death from external causes|
 
 ## Chapter 1 - Data Preparation
-See the development of algorithms to prepare the data for Chapter 1 analytics. [Review the algorithms here (https://github.com/ianhambleton/repo_w003/wiki/Chapter 1: Data Preparation)
+See the development of algorithms to prepare the data for Chapter 1 analytics. [Review the algorithms here](https://github.com/ianhambleton/repo_w003/wiki/Chapter 1: Data Preparation)
