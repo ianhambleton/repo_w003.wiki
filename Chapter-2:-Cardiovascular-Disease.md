@@ -1,4 +1,4 @@
-The following DO files create the analytics for the second part of Chapter 1 - dealing with deaths - number of deaths and age-standardized mortality rates for WHO-regions and for PAHO subregions. 
+The following DO files create the analytics for Chapter 2: Cardiovascular Diseases. 
 
 ---
 #### Preparing age-standardized mortality rate data 
