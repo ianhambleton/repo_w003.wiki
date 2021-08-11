@@ -145,7 +145,7 @@ Saved datasets
 
 
 
-
+---
 <details><summary> 
 
 **_(chap2-000b-mr-subregion-groups.do)_<br>Age-standardized mortality rates for 10 major disease groups. By WHO subregion**</summary><blockquote>
@@ -182,7 +182,7 @@ Saved datasets
 
 
 
-
+---
 <details><summary> 
 
 **_(chap2-000c-mr-country-groups.do)_<br>Age-standardized mortality rates for 10 major disease groups. By countries of the Americas**</summary><blockquote>
@@ -212,7 +212,7 @@ Saved datasets
 
 
 
-
+---
 <details><summary> 
 
 **_(chap2-000d-deaths.do)_<br>Age-standardized mortality rates for 57 individual causes of death. By countries of the Americas**</summary><blockquote>
@@ -229,5 +229,39 @@ Saved datasets
 </blockquote></details>
 
 
+<details><summary> 
 
+**_(chap2-000d-join.do)_<br>Joining the age-standardized mortality rates into one file**</summary><blockquote>
+
+We also use this DO file to replace overall rates with sex-specific rates for certain conditions:
+- female cancers
+- male concers
+
+input datasets: 
+
+**deaths**
+- chap2_000d_dths
+- chap2_000d_dths_both
+
+**mortality rates**
+- chap2_000a_mr_region.dta 
+- chap2_000a_mr_subregion.dta 
+- chap2_000a_mr_country.dta 
+- chap2_000a_mr_region_both_updated.dta 
+- chap2_000a_mr_subregion_both_updated.dta 
+- chap2_000a_mr_country_both_updated.dta 
+
+Saved datasets
+- chap2_000_mr.dta 
+
+</blockquote></details>
+
+---
+
+Disability adjusted life years are calculated and saved in a similar fashion to datasets (a-d) above.
+
+- (e) WHO regions
+- (f) Subregons of the Americas
+- (g) 33 countries of the Americas
+- (h) Calculation of DALY counts for regions, subregions, and countries. Joining of all calculated datasets.
 
