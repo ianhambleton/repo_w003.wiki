@@ -41,6 +41,19 @@ input dataset:
 - who-ghe-deaths-001-who2 (The Americas only)
 
 </blockquote></details>
+
+
+
+<details><summary> 
+
+**_(chap1-death-045-rate-country.do)_<br>The Americas only. PAHO-Countries. Mortality Rate calculations.**</summary><blockquote>
+
+input dataset: 
+- who-ghe-deaths-001-who2 (The Americas only)
+
+</blockquote></details>
+
+
   
 <details><summary> 
 
