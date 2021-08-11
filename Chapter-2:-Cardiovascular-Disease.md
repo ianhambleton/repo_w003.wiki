@@ -100,7 +100,7 @@ Saved datasets
 
 <details><summary> 
 
-**_(chap2-102-cvd-daly-region.do)_<br>Calculation of age-standardized DALY rates for WHO-regions**</summary><blockquote>
+**_(chap2-112-cvd-daly-region.do)_<br>Calculation of age-standardized DALY rates for WHO-regions**</summary><blockquote>
 
 Algorithm to produce age-standardized DALY rates for each WHO region.
 Age-standardized to the WHO (2000) standard population (up to 75+ years)
@@ -117,7 +117,7 @@ Saved datasets
 
 <details><summary> 
 
-**_(chap2-104-cvd-daly-country.do)_<br>Calculation of age-standardized DALY rates for countries of the Americas**</summary><blockquote>
+**_(chap2-114-cvd-daly-country.do)_<br>Calculation of age-standardized DALY rates for countries of the Americas**</summary><blockquote>
 
 Algorithm to produce age-standardized DALY rates for each of 33 countries in the Americas.
 Age-standardized to the WHO (2000) standard population (up to 75+ years)
@@ -134,7 +134,7 @@ Saved datasets
 
 <details><summary> 
 
-**_(chap2-106-cvd-daly-join.do)_<br>Joining the DALY rate datasets into a single DALY rate dataset**</summary><blockquote>
+**_(chap2-116-cvd-daly-join.do)_<br>Joining the DALY rate datasets into a single DALY rate dataset**</summary><blockquote>
 
 Algorithm to join age-standardized DALY rates for WHO regions, PAHO subregions, and countries of the Americas. 
 Age-standardized to the WHO (2000) standard population (to 75+ years)
@@ -242,3 +242,33 @@ output file:
 - table_cvd.docx
 
 </blockquote></details>
+
+
+<details><summary> 
+
+**_(chap2-220-cvd-byage.do)_<br>(Equiplot) Percentage of all deaths/DALYs in 5 broad age groups.**</summary><blockquote>
+
+The broad age groups are:
+- young children
+- adolescents
+- young adults
+- older adults
+- elderly
+
+input dataset: 
+- chap2_cvd_byage (Dataset created in: chap2-102-cvd-rate-region)
+- chap2_cvd_byage_daly (Dataset created in: chap2-112-cvd-daly-region)
+
+</blockquote></details>
+
+
+<details><summary> 
+
+**_(chap2-230-cvd-equiplot.do)_<br>(Panel Equiplot) Mortality rate equiplot among 33 countries of the Americas, for 5 panels (CVD causes of deaths)**</summary><blockquote>
+
+input dataset: 
+- chap2_cvd_mr
+- chap2_cvd_daly
+
+</blockquote></details>
+
