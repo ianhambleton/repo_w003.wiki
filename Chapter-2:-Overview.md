@@ -265,3 +265,69 @@ Disability adjusted life years are calculated and saved in a similar fashion to 
 - (g) 33 countries of the Americas
 - (h) Calculation of DALY counts for regions, subregions, and countries. Joining of all calculated datasets.
 
+---
+
+**ANALYSES and GRAPHICS**
+
+<details><summary> 
+
+**_(chap2-002-deaths-panel.do)_<br>Collating deaths between 2000 and 2019 for women and men for major causes of death**</summary><blockquote>
+
+input dataset: 
+- who-ghe-deaths-001-who2-allcauses (WHO2 = The Americas)
+
+Saved datasets
+- chap2_deaths_panel.dta (Women [sex=2] and Men [sex=1] separately)
+- chap2_deaths_panel_both.dta (Women and men combined, sex==3)
+
+</blockquote></details>
+
+
+
+<details><summary> 
+
+**_(chap2-003-daly-panel.do)_<br>Collating DALYs between 2000 and 2019 for women and men for major causes of death**</summary><blockquote>
+
+input dataset: 
+- who-ghe-deaths-001-who2-allcauses (WHO2 = The Americas)
+
+Saved datasets
+- chap2_daly_panel.dta (Women [sex=2] and Men [sex=1] separately)
+- chap2_daly_panel_both.dta (Women and men combined, sex==3)
+
+</blockquote></details>
+
+
+<details><summary> 
+
+**_(chap2-004-initial-bar.do)_<br>(BAR CHART) Deaths and DALYs between 2000 and 2019 for women and men for major causes of death**</summary><blockquote>
+
+input dataset: 
+- chap2_deaths_panel
+- chap2_daly_panel
+
+</blockquote></details>
+
+
+
+<details><summary> 
+
+**_(chap2-004-initial-panel.do)_<br>(PANEL CHART) Deaths and DALYs between 2000 and 2019 for women and men for major causes of death**</summary><blockquote>
+
+input dataset: 
+- chap2_deaths_panel
+- chap2_daly_panel
+
+</blockquote></details>
+
+
+
+<details><summary> 
+
+**_(chap2-006-initial-slopechart.do)_<br>(SLOPE CHART) Top 20 Causes of Deaths and DALYs in 2019 for women and men combined**</summary><blockquote>
+
+input dataset: 
+- chap2_000_mr
+- chap2_000_daly
+
+</blockquote></details>
