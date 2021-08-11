@@ -1,20 +1,25 @@
-The following DO files create the analytics for Chapter 2: Cardiovascular Diseases. 
+The following DO files create the analytics for Chapter 2: Cancers
 
 ---
-#### Preparing age-standardized mortality rate data 
+#### Graphics and Tabular outputs 
 
 <details><summary> 
 
-**_(chap2-100-cvd-rate-subregion.do)_<br>Calculation of age-standardized mortality rates for PAHO-subregions**</summary><blockquote>
+**_(chap2-310-cancer-table.do)_<br>Initial Table of summary metrics for Cancers.**</summary><blockquote>
 
-Algorithm to produce age-standardized mortality rates for each PAHO subregion.
-Age-standardized to the WHO (2000) standard population
- 
+Metrics and sparkline graphics grouped into a visual table.
+We identify the top 10 cancers for this table
+
 input dataset: 
-- who-ghe-deaths-001-who2-allcauses (WHO2 = The Americas)
+- chap2_000_mr (mortality rates)
+**Used to add rates/DALYs for ALL-CANCERS COMBINED into dataset**
+- chap2_000a_mr_region_groups
+- chap2_000a_mr_region_groups_both
+- chap2_000a_daly_region_groups
+- chap2_000a_daly_region_groups_both
+- chap2_initial_panel -- DEATHS and DALYs for all-cancers combined
 
-Saved datasets
-- chap2_cvd_001.dta (Women [sex=2] and Men [sex=1] separately)
-- chap2_cvd_001_both.dta (Women and men combined, sex==3)
+output file:
+- table_cancer.docx
 
 </blockquote></details>
