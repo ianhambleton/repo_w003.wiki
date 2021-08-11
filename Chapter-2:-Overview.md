@@ -196,8 +196,6 @@ Saved datasets
 
 </blockquote></details>
 
-
-
 <details><summary> 
 
 **_(chap2-000c-mr-subregion.do)_<br>Age-standardized mortality rates for 57 individual causes of death. By countries of the Americas**</summary><blockquote>
@@ -210,4 +208,26 @@ Saved datasets
 - chap2_000c_mr_country_both.dta (Women and men combined, sex==3)
 
 </blockquote></details>
+
+
+
+
+
+<details><summary> 
+
+**_(chap2-000d-deaths.do)_<br>Age-standardized mortality rates for 57 individual causes of death. By countries of the Americas**</summary><blockquote>
+
+Death count for Americas (one region), for subregions of the Americas, and for the 33 countries of the Americas.
+
+input dataset: 
+- who-ghe-deaths-001-who2-allcauses (WHO2 = The Americas)
+
+Saved datasets
+- chap2_000d_dths.dta (Women [sex=2] and Men [sex=1] separately)
+- chap2_000d_dths_both.dta (Women and men combined, sex==3)
+
+</blockquote></details>
+
+
+
 
