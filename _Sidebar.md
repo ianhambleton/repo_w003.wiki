@@ -4,7 +4,7 @@
     - [GHE. Example Graphics for Report Outline](https://github.com/ianhambleton/repo_w003/wiki/GHE:-Example-Graphics)  
     - [Chapter 1. Analytics (Life Expectancy)](https://github.com/ianhambleton/repo_w003/wiki/Chapter-1:-Analytics-(Life-Expectancy))
     - [Chapter 1. Analytics (Deaths)](https://github.com/ianhambleton/repo_w003/wiki/Chapter-1:-Analytics-(Deaths))
-    - [Chapter 2. Analytics - CVD](https://github.com/ianhambleton/repo_w003/wiki/Chapter-2:-Overview)
+    - [Chapter 2. Analytics - Overview](https://github.com/ianhambleton/repo_w003/wiki/Chapter-2:-Overview)
     - [Chapter 2. Analytics - CVD](https://github.com/ianhambleton/repo_w003/wiki/Chapter-2:-Cardiovascular-Disease)
     - [Chapter 2. Analytics - Cancers](https://github.com/ianhambleton/repo_w003/wiki/Chapter-2:-Cancer)
     - [Chapter 2. Analytics - Chronic Respiratory Disease](https://github.com/ianhambleton/repo_w003/wiki/Chapter-2:-Chronic-Respiratory-Disease)
